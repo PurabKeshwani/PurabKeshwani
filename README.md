@@ -1,20 +1,71 @@
-<h1 align="center">Hi 👋, I'm Purab Keshwani</h1>
-<h3 align="center">A passionate Web Developer from India currently Learning DSA & Backend Development</h3>
+<p align="center"><img src="./assets/receipt.svg" width="480" alt="Receipt: Purab Keshwani, full-stack developer, Mumbai. B.E. Computer Engineering at VESIT, CGPA 9.63."></p>
 
-- 🔭 I’m currently working on a full Fledged Password Generator with multiple Filter Options **Password Generator**
+<p align="center">Final-year computer engineering student who builds software for real businesses:<br>a thrift marketplace, a repair shop, a salon chain, an inventory app.</p>
 
-- 🌱 I’m currently learning DSA and Web Development **@DOT BATCH -- Love Babbar**
+### Work
+```text
+1x Jr. software developer ...................... now
+  ISA-VESIT, since May 2025. Offline-first caching
+  and faster Supabase reads for Lumina, a Flutter
+  inventory app. Also a deadline tracker for
+  council members.
+1x Full-stack developer ....................... 2026
+  Indian Dropshippers. Multi-tenant print-on-demand
+  platform: brand and super-admin panels on React
+  and Postgres.
+1x App developer intern ....................... 2025
+  Kechi. White-label salon SaaS with roles,
+  appointments, Google Calendar and multi-branch
+  support.
+```
 
-- 💬 Ask me about **HTML , CSS , JS**
+### Projects
+```text
+1x FAD ecosystem .............................. LIVE
+  Thrift marketplace in React and Framer Motion, an
+  admin panel for orders and event-day stock, and
+  edge functions that send WhatsApp and email.
+1x FAD invoice app ................................ 
+  Flutter. Prints receipts like the one above over
+  Bluetooth, works offline on event days.
+1x Keshwani Digital ........................... LIVE
+  Repair-shop manager for laptops, CCTV and UPS:
+  technician assignment, warranty flow, WhatsApp
+  updates.
+1x Product management app ......................... 
+  Java Swing in strict MVC, with inheritance,
+  polymorphism and custom exceptions.
+```
 
-- 📫 How to reach me **purabkeshwani1999@gmail.com**
+### Stack
+```text
+Web ................... React, Vite, Tailwind, Redux
+Mobile ............................... Flutter, Dart
+Backend ............ Supabase, Hono on Workers, Node
+Data ............ Postgres, MongoDB, MySQL, Firebase
+Payments ............................ Razorpay, PayU
+Languages .............. Java, JavaScript, Dart, SQL
+```
 
-- ⚡ Fun fact **I think I am Funny**
+### Also on the bill
+```text
+Lead speaker, Cyber-Vault ......................... 
+  Taught cybersecurity live to 1,500+ students on
+  YouTube.
+Winner, VR-QUEST .................................. 
+  ISA-VESIT workshop.
+Full-stack bootcamp ............................... 
+  Six-month cohort.
+```
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/purab_keshwani_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="purab_keshwani_" height="30" width="40" /></a>
-</p>
+```text
+Subtotal ........................ 14 months shipping
+Tax ....................... 0.00 (bugs not included)
+TOTAL .................................... 9.63 CGPA
+```
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center">Thank you. Come again.<br><sub>No refunds. Hotfixes on request.</sub></p>
+
+<p align="center"><a href="mailto:purabkeshwani1999@gmail.com"><img src="./assets/barcode.svg" width="480" alt="Barcode that encodes my email, purabkeshwani1999@gmail.com. Click to write to me."></a></p>
+
+<p align="center"><a href="https://www.linkedin.com/in/purabkeshwani">LinkedIn</a> &nbsp; <a href="https://instagram.com/purab_keshwani_">Instagram</a> &nbsp; <a href="mailto:purabkeshwani1999@gmail.com">Email</a></p>
